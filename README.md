@@ -127,7 +127,4 @@ The app will launch at `http://localhost:3000` (Frontend) and `http://localhost:
 
 ---
 
-## 👨‍💻 Author
-Developed with ❤️ by **Harsha**.
 
-*This project is open-source and available for educational purposes.*
