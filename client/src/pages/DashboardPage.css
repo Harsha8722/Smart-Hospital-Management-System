@@ -1,0 +1,179 @@
+.dashboard-page,
+.admin-dashboard {
+    min-height: calc(100vh - 70px);
+    padding: 3rem 0;
+    background: var(--bg-secondary);
+}
+
+.page-header {
+    text-align: center;
+    margin-bottom: 3rem;
+}
+
+.page-header h1 {
+    font-size: 2.5rem;
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.page-header p {
+    color: var(--text-secondary);
+    font-size: 1.125rem;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+    margin-bottom: 3rem;
+}
+
+.stat-card {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    gap: 1.5rem;
+    align-items: center;
+    transition: var(--transition);
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-xl);
+}
+
+.stat-icon {
+    font-size: 3rem;
+    width: 70px;
+    height: 70px;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.stat-info {
+    flex: 1;
+}
+
+.stat-label {
+    color: var(--text-secondary);
+    font-size: 0.875rem;
+    margin: 0 0 0.5rem 0;
+    font-weight: 600;
+}
+
+.stat-value {
+    color: var(--text-primary);
+    font-size: 2rem;
+    font-weight: 800;
+    margin: 0;
+}
+
+.appointments-list {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.no-data {
+    text-align: center;
+    padding: 5rem 0;
+    background: white;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+}
+
+.no-data-icon {
+    font-size: 5rem;
+    margin-bottom: 1rem;
+    opacity: 0.5;
+}
+
+.no-data h3 {
+    color: var(--text-primary);
+    margin-bottom: 0.5rem;
+}
+
+.no-data p {
+    color: var(--text-secondary);
+}
+
+.pending-doctors {
+    margin-top: 3rem;
+}
+
+.pending-doctors h2 {
+    color: var(--text-primary);
+    margin-bottom: 1.5rem;
+}
+
+.doctors-list {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.doctor-approval-card {
+    background: white;
+    padding: 2rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-md);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 2rem;
+}
+
+.doctor-details h3 {
+    margin: 0 0 0.5rem 0;
+    color: var(--text-primary);
+}
+
+.doctor-details .specialization {
+    color: var(--primary);
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+}
+
+.doctor-details p {
+    color: var(--text-secondary);
+    margin: 0.25rem 0;
+}
+
+.doctor-details .registration {
+    font-size: 0.875rem;
+    color: var(--text-light);
+}
+
+.approval-actions {
+    display: flex;
+    gap: 1rem;
+}
+
+@media (max-width: 768px) {
+
+    .dashboard-page,
+    .admin-dashboard {
+        padding: 2rem 0;
+    }
+
+    .stats-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-approval-card {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .approval-actions {
+        width: 100%;
+    }
+
+    .approval-actions .btn {
+        flex: 1;
+    }
+}

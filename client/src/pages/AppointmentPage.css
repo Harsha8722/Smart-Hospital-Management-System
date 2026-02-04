@@ -1,0 +1,131 @@
+.appointment-page {
+    min-height: calc(100vh - 70px);
+    padding: 3rem 0;
+    background: var(--bg-secondary);
+}
+
+.appointment-container {
+    max-width: 700px;
+    margin: 0 auto;
+    background: white;
+    border-radius: var(--radius-xl);
+    padding: 3rem;
+    box-shadow: var(--shadow-xl);
+}
+
+.appointment-container h1 {
+    text-align: center;
+    margin-bottom: 2rem;
+    color: var(--text-primary);
+}
+
+.doctor-summary {
+    display: flex;
+    gap: 1.5rem;
+    padding: 1.5rem;
+    background: var(--bg-secondary);
+    border-radius: var(--radius-lg);
+    margin-bottom: 2rem;
+    align-items: center;
+}
+
+.doctor-avatar-large {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 2.5rem;
+    font-weight: 700;
+    flex-shrink: 0;
+}
+
+.doctor-summary h2 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.5rem;
+}
+
+.doctor-summary .specialization {
+    color: var(--primary);
+    font-weight: 600;
+    margin: 0 0 0.5rem 0;
+}
+
+.doctor-summary p {
+    color: var(--text-secondary);
+    margin: 0;
+}
+
+.appointment-form {
+    margin-top: 2rem;
+}
+
+.consultation-types {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+.type-option {
+    padding: 1.5rem;
+    border: 2px solid var(--border);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: var(--transition);
+    text-align: center;
+}
+
+.type-option:hover {
+    border-color: var(--primary-light);
+    transform: translateY(-2px);
+}
+
+.type-option.active {
+    border-color: var(--primary);
+    background: linear-gradient(135deg, rgba(79, 70, 229, 0.05) 0%, rgba(99, 102, 241, 0.05) 100%);
+}
+
+.type-option input {
+    display: none;
+}
+
+.type-option h4 {
+    margin: 0 0 0.5rem 0;
+    color: var(--text-primary);
+}
+
+.type-option p {
+    margin: 0;
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+}
+
+@media (max-width: 768px) {
+    .appointment-page {
+        padding: 2rem 0;
+    }
+
+    .appointment-container {
+        padding: 2rem 1.5rem;
+    }
+
+    .consultation-types,
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .doctor-summary {
+        flex-direction: column;
+        text-align: center;
+    }
+}

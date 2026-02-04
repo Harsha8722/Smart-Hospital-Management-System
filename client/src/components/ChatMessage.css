@@ -1,0 +1,74 @@
+.chat-message {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.5rem;
+    animation: fadeIn 0.4s ease-out;
+}
+
+.user-message {
+    flex-direction: row-reverse;
+}
+
+.message-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    flex-shrink: 0;
+    box-shadow: var(--shadow-md);
+}
+
+.bot-message .message-avatar {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+}
+
+.user-message .message-avatar {
+    background: linear-gradient(135deg, var(--secondary) 0%, #34D399 100%);
+}
+
+.message-content {
+    max-width: 70%;
+    flex: 1;
+}
+
+.message-bubble {
+    padding: 1rem 1.25rem;
+    border-radius: var(--radius-lg);
+    box-shadow: var(--shadow-sm);
+}
+
+.bot-message .message-bubble {
+    background: white;
+    border: 2px solid var(--bg-tertiary);
+    border-bottom-left-radius: 0.25rem;
+}
+
+.user-message .message-bubble {
+    background: linear-gradient(135deg, var(--primary) 0%, var(--primary-light) 100%);
+    color: white;
+    border-bottom-right-radius: 0.25rem;
+    margin-left: auto;
+}
+
+.message-bubble p {
+    margin: 0;
+    line-height: 1.6;
+}
+
+.message-bubble ul {
+    margin: 0.5rem 0;
+    padding-left: 1.25rem;
+}
+
+.message-bubble li {
+    margin: 0.25rem 0;
+}
+
+@media (max-width: 768px) {
+    .message-content {
+        max-width: 80%;
+    }
+}
